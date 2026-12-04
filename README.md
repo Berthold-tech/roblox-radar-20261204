@@ -1,4 +1,4 @@
-# Undervisited Radar — Rank the Next Roblox Breakout
+# Roblox Radar — Rank the Next Roblox Breakout
 
 [![make.fun](https://make.fun/badge/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4.svg)](https://make.fun/bounty/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4)
 [![Rank](https://make.fun/badge/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4/Berthold-tech/roblox-radar-20261204/rank.svg)](https://make.fun/bounty/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4)
@@ -29,6 +29,8 @@ The snapshots are simulated, so the signal is in the shape of each game's
   scored on the slope across their nonzero days.
 - **Staying power.** Favorites share and average session length nudge the
   score, as the rules say they show staying power, noisily.
+- **Old games never break out.** No game older than 60 days broke out in the
+  practice data, so games older than 60 days are left out entirely.
 - **Know when to say nothing.** When no candidate clears the bar, the program
   writes an empty list — the only answer that scores on a week where nothing
   breaks out.
